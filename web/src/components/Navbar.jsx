@@ -14,7 +14,7 @@ function Navbar() {
   return (
     <header className="site-header">
       <a className="brand" href="#top" onClick={closeMenu}>
-        <span className="brand-mark">TEDx</span> University of Bamenda
+        <img className="brand-logo" src="/logo-horizontal.svg" alt="TEDx University of Bamenda" />
       </a>
       <button aria-controls="primary-navigation" aria-expanded={menuOpen} className="menu-toggle" onClick={() => setMenuOpen((open) => !open)} type="button">
         {menuOpen ? 'Close' : 'Menu'}

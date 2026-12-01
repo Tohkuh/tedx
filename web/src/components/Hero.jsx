@@ -4,9 +4,10 @@ function Hero() {
   return (
     <section aria-labelledby="hero-title" className="hero-layout" id="top">
       <div className="hero-copy">
-        <div className="event-meta">BAMENDA</div>
+        <div className="event-meta">Saturday 03rd April 2027</div>
+        <div className="hero-eyebrow">Our Theme.</div>
         <h1 className="hero-title font-display" id="hero-title">Beyond the <span className="gold-text">Applause</span></h1>
-        <p className="hero-description">Ideas worth spreading from the Grassfields. A day of talks, performance and conversation about what remains when the clapping stops.</p>
+        <p className="hero-description">Redefining Growth Through Real Value, Quiet Consistency and Lasting Impact.</p>
         <div className="hero-actions">
           <a className="btn btn-primary" href={reckotTicketsUrl}>Buy tickets</a>
         </div>
