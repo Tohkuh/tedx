@@ -13,7 +13,6 @@ function SitePageFrame({ children }) {
       <footer className="public-page-footer">
         <Link to="/">TEDxUniversity of Bamenda</Link>
         <Link to="/sponsors">Sponsors</Link>
-        <Link to="/referrals">Referrals</Link>
       </footer>
     </main>
   )

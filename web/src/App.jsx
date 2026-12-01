@@ -11,8 +11,6 @@ import Tickets from './components/Tickets.jsx'
 import ToghuBand from './components/ToghuBand.jsx'
 import { Navigate, Route, Routes } from 'react-router-dom'
 import SponsorsPage from './components/SponsorsPage.jsx'
-import ReferralsPage from './components/ReferralsPage.jsx'
-import AdminPage from './components/AdminPage.jsx'
 
 function App() {
   return (
@@ -38,8 +36,6 @@ function App() {
         </main>
       )} />
       <Route path="/sponsors" element={<SponsorsPage />} />
-      <Route path="/referrals" element={<ReferralsPage />} />
-      <Route path="/admin/*" element={<AdminPage />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   )

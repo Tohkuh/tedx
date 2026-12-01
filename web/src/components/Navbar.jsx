@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { reckotTicketsUrl } from '../data/content.js'
 
 const links = [
   ['About', '#about'], ['Theme', '#theme'], ['Speakers', '#speakers'],
@@ -21,7 +22,7 @@ function Navbar() {
       <nav aria-label="Main navigation" className={`site-nav${menuOpen ? ' is-open' : ''}`} id="primary-navigation">
         {links.map(([label, href]) => <a href={href} key={href} onClick={closeMenu}>{label}</a>)}
       </nav>
-      <a className="btn btn-primary" href="#tickets" onClick={closeMenu}>Get tickets</a>
+      <a className="btn btn-primary" href={reckotTicketsUrl} onClick={closeMenu}>Get tickets</a>
     </header>
   )
 }

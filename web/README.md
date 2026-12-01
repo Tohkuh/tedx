@@ -1,28 +1,31 @@
-# TEDxUniversity of Bamenda
+# TEDxUniversity of Bamenda frontend
 
-The TEDxUniversity of Bamenda event site, built with React, Vite, and Tailwind CSS v4.
+Standalone React 19 frontend built with Vite and Tailwind CSS. Ticket selection,
+payment, and purchase are handled by Reckot.
 
 ## Requirements
 
-- Node.js 20.19+ or 22.12+
+- Node.js 22.12+
 - npm
 
-## Install
+## Local development
 
-```bash
-npm install
-```
+From this directory, install dependencies and start the development server:
 
-To configure the Laravel API base URL, copy `.env.example` to `.env` and update `VITE_API_URL` as needed. Checkout and code redemption currently use local stubs and make no network requests.
-
-## Run
-
-```bash
+```powershell
+npm ci
 npm run dev
 ```
 
-## Build
+The “Buy tickets” links open the TEDx University of Bamenda event on Reckot.
+No local payment API or database is required.
 
-```bash
+## Checks and production build
+
+```powershell
+npm run lint
 npm run build
 ```
+
+The production files are written to `dist`. Netlify and Vercel deployment
+configuration is in the repository root; see [the deployment guide](../README.md).
