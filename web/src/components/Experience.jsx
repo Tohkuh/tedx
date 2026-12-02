@@ -1,7 +1,7 @@
 const experiences = [
-  ['Talks', '[Session format and timing]'],
-  ['Performances', '[Music, dance, craft]'],
-  ['Conversations', '[Networking and breaks]'],
+  ['Talks', 'A curated series of TED-style talks that challenge assumptions and transform thoughtful ideas into conversations worth continuing.'],
+  ['Performances', 'Creative performances will be announced soon.'],
+  ['Conversations', 'Networking and community conversations will be announced soon.'],
 ]
 
 function Experience() {

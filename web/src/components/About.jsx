@@ -3,8 +3,8 @@ function About() {
     <section className="about-section" id="about">
       <div className="about-heading"><h2 className="section-title">About the event</h2></div>
       <div className="about-copy">
-        <p>TEDxUniversity of Bamenda brings students, creators and community leaders together to share ideas that start local and travel far.</p>
-        <p>This independent TEDx event is operated under license from TED.</p>
+        <p>TEDxUniversity of Bamenda is an independently organized TEDx event in Bamenda, held under a license from TED and designed to bring local ideas into meaningful conversations.</p>
+        <p>As the first of its kind at the University of Bamenda, the event creates space for students, creators and community leaders to share original ideas, challenge perspectives and build connections that outlive the stage.</p>
       </div>
     </section>
   )

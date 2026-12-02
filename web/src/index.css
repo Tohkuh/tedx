@@ -153,7 +153,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .contact-section { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px; padding: 64px 48px; }
 .contact-details { display: flex; flex-direction: column; gap: 8px; }
 .contact-section .section-title { margin: 0; font-size: 32px; }
-.contact-details span, .license-copy { color: var(--color-muted); }
+.contact-details a, .contact-details span, .license-copy { color: var(--color-muted); }
+.social-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px; }
+.social-links a { min-height: 44px; align-items: center; color: var(--color-cream); font-weight: 700; }
+.social-links a:hover { color: var(--color-gold); }
 .license-copy { max-width: 420px; font-size: 14px; line-height: 1.6; }
 
 @media (max-width: 1050px) {
