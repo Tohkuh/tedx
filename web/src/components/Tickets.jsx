@@ -1,11 +1,47 @@
 import { reckotTicketsUrl } from '../data/content.js'
 
+const standardBenefits = [
+  'Full event access',
+  'Lunch and coffee breaks',
+  'TEDx merchandise',
+  'Virtual certificate of attendance',
+]
+
+const ticketOptions = [
+  {
+    name: 'Student',
+    price: '3,000 FCFA',
+    benefits: standardBenefits,
+  },
+  {
+    name: 'Regular',
+    price: '5,000 FCFA',
+    benefits: [...standardBenefits, 'Priority seating'],
+  },
+  {
+    name: 'VIP',
+    price: '10,000 FCFA',
+    benefits: [...standardBenefits, 'Priority seating', 'TEDx premium package', 'Physical certificate of attendance'],
+  },
+]
+
 function Tickets() {
   return (
     <section className="tickets-section" id="tickets">
       <h2 className="tickets-title">Tickets</h2>
-      <p className="tickets-intro">Join us at Alliance Française Bamenda on Saturday 3rd April 2027. Choose your ticket option and complete your purchase securely on Reckot.</p>
-      <a className="btn btn-primary" href={reckotTicketsUrl}>Buy tickets on Reckot</a>
+      <p className="tickets-intro">Join us in Bamenda on Saturday 3rd April 2027. The venue will be announced once confirmed. Choose your ticket option and complete your purchase securely on Reckot.</p>
+      <div className="ticket-grid">
+        {ticketOptions.map(({ name, price, benefits }) => (
+          <article className="ticket-card" key={name}>
+            <h3 className="ticket-name">{name}</h3>
+            <p className="ticket-price">{price}</p>
+            <ul className="ticket-benefits">
+              {benefits.map((benefit) => <li key={benefit}>{benefit}</li>)}
+            </ul>
+            <a className="btn btn-primary" href={reckotTicketsUrl}>Choose {name}</a>
+          </article>
+        ))}
+      </div>
     </section>
   )
 }
