@@ -1,7 +1,11 @@
 function Theme() {
   return (
     <section className="theme-section" id="theme">
-      <div aria-hidden="true" className="toghu-wide"><span>Beyond the Applause</span></div>
+      <div aria-hidden="true" className="theme-art">
+        <span className="theme-art-label">THE 2027 THEME</span>
+        <span className="theme-art-title">Beyond<br />the<br />Applause</span>
+        <span className="theme-art-rule" />
+      </div>
       <div className="theme-copy">
         <h2 className="section-title gold-text">The theme</h2>
         <p>Beyond the Applause explores what remains after recognition fades: the quiet decisions, consistent effort and shared responsibility that turn ideas into real impact.</p>
