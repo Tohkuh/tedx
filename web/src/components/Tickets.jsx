@@ -29,7 +29,7 @@ function Tickets() {
   return (
     <section className="tickets-section" id="tickets">
       <h2 className="tickets-title">Tickets</h2>
-      <p className="tickets-intro">Join us in Bamenda on Saturday 3rd April 2027. The venue will be announced once confirmed. Choose your ticket option and complete your purchase securely on Reckot.</p>
+      <p className="tickets-intro">Join us for TEDxUniversity of Bamenda 2027: Beyond the Applause, on Saturday 3rd April in Bamenda. The venue will be announced once confirmed. Choose your ticket option and complete your purchase securely on Reckot.</p>
       <div className="ticket-grid">
         {ticketOptions.map(({ name, price, benefits }) => (
           <article className="ticket-card" key={name}>
