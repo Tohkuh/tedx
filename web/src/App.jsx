@@ -1,10 +1,10 @@
 import About from './components/About.jsx'
-import Announcements from './components/Announcements.jsx'
 import Contact from './components/Contact.jsx'
 import Experience from './components/Experience.jsx'
 import Faq from './components/Faq.jsx'
 import Hero from './components/Hero.jsx'
 import Navbar from './components/Navbar.jsx'
+import Purpose from './components/Purpose.jsx'
 import SponsorsPartners from './components/SponsorsPartners.jsx'
 import Speakers from './components/Speakers.jsx'
 import Talks from './components/Talks.jsx'
@@ -22,8 +22,8 @@ function App() {
           <Navbar />
           <ToghuBand />
           <Hero />
-          <Announcements />
           <About />
+          <Purpose />
           <Theme />
           <Speakers />
           <Experience />
