@@ -99,6 +99,26 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .section-title { margin: 0; font-family: "Brigolle", "Helvetica Neue", sans-serif; font-size: 44px; font-weight: 400; line-height: .86; text-transform: uppercase; }
 .about-copy { display: flex; flex: 2 1 480px; flex-direction: column; gap: 16px; color: #fff; font-size: 18px; line-height: 1.7; }
 .about-copy p, .theme-copy p { margin: 0; }
+.announcements-section {
+  padding: clamp(56px, 6vw, 82px) clamp(24px, 7vw, 100px);
+  background: #f6f4f0;
+  color: #191919;
+}
+.announcements-section .section-kicker { margin-bottom: 12px; }
+.announcements-section .section-title { margin-bottom: 22px; }
+.announcement-empty {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  border: 1px solid #e6e1d9;
+  border-left: 3px solid var(--color-brand-red);
+  padding: 20px 24px;
+  background: #fff;
+}
+.announcement-status { color: #252525; font-size: 16px; font-weight: 700; }
+.announcement-empty p { margin: 0; color: #696660; font-size: 15px; line-height: 1.6; }
 .theme-section { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding: 80px 48px; background: #000; }
 .toghu-wide { display: flex; flex: 1 1 360px; min-height: 240px; align-items: center; justify-content: center; border: 3px solid #EB0028; background: #000 url('/assets/toghu_full.jpg') center / cover no-repeat; }
 .toghu-wide span { padding: 12px 20px; background: #000; color: #fff; font-family: "Brigolle", "Helvetica Neue", sans-serif; font-size: 28px; font-weight: 400; text-transform: uppercase; text-align: center; }

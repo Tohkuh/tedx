@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { reckotTicketsUrl } from '../data/content.js'
 
 const links = [
-  ['About', '#about'], ['Theme', '#theme'], ['Speakers', '#speakers'],
+  ['About', '#about'], ['Announcements', '#announcements'], ['Theme', '#theme'], ['Speakers', '#speakers'],
   ['Experience', '#experience'], ['Talks', '#talks'], ['Sponsors', '#sponsors'], ['Tickets', '#tickets'],
   ['FAQ', '#faq'], ['Contact', '#contact'],
 ]
