@@ -6,6 +6,7 @@ import Hero from './components/Hero.jsx'
 import Navbar from './components/Navbar.jsx'
 import SponsorsPartners from './components/SponsorsPartners.jsx'
 import Speakers from './components/Speakers.jsx'
+import Talks from './components/Talks.jsx'
 import Theme from './components/Theme.jsx'
 import Tickets from './components/Tickets.jsx'
 import ToghuBand from './components/ToghuBand.jsx'
@@ -20,16 +21,14 @@ function App() {
           <Navbar />
           <ToghuBand />
           <Hero />
-          <ToghuBand />
           <About />
           <Theme />
           <Speakers />
           <Experience />
           <ToghuBand variant="blue" />
+          <Talks />
           <SponsorsPartners />
-          <ToghuBand />
           <Tickets />
-          <ToghuBand variant="braid" />
           <Faq />
           <Contact />
           <ToghuBand />
